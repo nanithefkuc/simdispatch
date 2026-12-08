@@ -128,7 +128,7 @@ its capability tokens. Pinned exactly to the crates.io release carrying
 upstream):
 
 ```toml
-archmage = "=0.9.29"
+archmage = "=0.9.33"
 ```
 
 ## License

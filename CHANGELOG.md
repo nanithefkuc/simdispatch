@@ -6,10 +6,18 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] — 2026-12-08
+
 ### Added
 
 - CI runs the crate validation gate, checks the minimum supported Rust
   toolchain, and exercises the scalar environment override on a hosted runner.
+
+### Changed
+
+- `archmage` is pinned at `=0.9.33`. Crates depending on both `simdispatch`
+  and `archmage` move to the same release, since Cargo admits one `archmage`
+  0.9.x per build.
 
 ## [0.2.0] — 2026-09-28
 
@@ -80,3 +88,4 @@ All notable changes to this project are documented here. The format follows
 [0.0.0]: https://github.com/nanithefkuc/simdispatch/commits/main
 [0.1.0]: https://github.com/nanithefkuc/simdispatch/compare/b7c921f...f78b369
 [0.2.0]: https://github.com/nanithefkuc/simdispatch/compare/f78b369...main
+[0.2.1]: https://github.com/nanithefkuc/simdispatch/releases/tag/v0.2.1

@@ -61,8 +61,8 @@ this crate is written here.
 4. **No kernels, no intrinsics, no `unsafe`.** `#![deny(unsafe_code)]` at the
    root. This crate composes proofs, it does not compute bytes.
 5. **One runtime dependency: `archmage`, pinned exactly from crates.io.** The
-   pin is `=0.9.29` — the first release carrying `X64V3GfniCryptoToken`
-   (`imazen/archmage#66`, merged upstream). No floating range: tier ordering
+   pin is `=0.9.33`, and every consumer pins the same release: Cargo admits
+   one `archmage` 0.9.x per build. No floating range: tier ordering
    feeds the downgrade check, so a bump is a deliberate re-pin that re-runs
    the ordering test. No other runtime dependency may be added without the
    umbrella exception process.
