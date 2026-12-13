@@ -45,3 +45,7 @@ required-features = ["sve"]
 [[test]]
 name = "sve_runtime"
 required-features = ["sve"]
+
+[profile.test]
+lto = "off"
+debug = "line-tables-only"
